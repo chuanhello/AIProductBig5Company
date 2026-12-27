@@ -4,6 +4,12 @@
 >
 > 線上互動圖表（支援高解析 **PNG 匯出**、**PDF 列印**、**Markdown 複製**與**單檔 HTML 下載**）：開啟本專案根目錄的 [`index.html`](./index.html)（啟用 GitHub Pages 後可直接由 `https://chuanhello.github.io/AIProductBig5Company/` 公開檢視）。
 
+## 最新圖表預覽（每日自動產出）
+
+![2026 五大 AI 巨頭在五大產品類別對位總覽（2026-12-27 查核）](./assets/ai-five-giants-matrix.png)
+
+> 高解析圖檔路徑：[`assets/ai-five-giants-matrix.png`](./assets/ai-five-giants-matrix.png)（2x Retina PNG，依照 HUASHU 簡報主題配色與紅框配置自動渲染）。
+
 ---
 
 ## 產品對位總覽矩陣
@@ -12,7 +18,7 @@
 | --- | --- | --- | --- | --- | --- |
 | **Google** | **Gemini** | **Gemini Canvas · Gemini Notebook**<br>並排共編、來源知識庫（原 NotebookLM）與 AI Studio | **Gemini Tasks · Gemini Agent**<br>原 Spark；雲端 VM 排程、跨 Workspace 與主動任務 | **Antigravity App · CLI**<br>多代理指揮、行動端與遠端代理（Jules 12/31 退場） | **Antigravity IDE · Extensions**<br>原生 Agent IDE 與擴充套件（Code Assist 僅留企業版） |
 | **Anthropic** | **Claude** | **Claude Artifacts · Design**<br>內建於對話之即時元件、UI 原型與 3D Builds 工作台 | **Claude Duet · Claude Cowork**<br>主動型雲端工作代理（12/10 開放）與整合式 Cowork | **Claude Code (CLI · Desktop)**<br>終端與獨立桌面代理、Claude Ship 與 PR Steward | **Claude Code IDE Extensions**<br>VS Code 與 JetBrains 官方側邊欄與 Diff 整合 |
-| **OpenAI** | **ChatGPT** | **ChatGPT Projects · Sites · Slides**<br>專案記憶區、即時網站託管、共編簡報與 Canvas | **ChatGPT Work（整合進 Chat）**<br>12/14 併入主對話，串聯 1,400+ 插件與 Skydive 控桌 | **OpenAI Codex (App · CLI · Cloud)**<br>整合進 ChatGPT 桌面端、CLI、雲端沙盒與手機遠端 | **Codex IDE Extension**<br>嵌入 VS Code 與相容編輯器側邊欄（GPT-6.3 Astra） |
+| **OpenAI** | **ChatGPT** | **ChatGPT Projects · Sites · Slides**<br>專案記憶區、即時網站託管、共編簡報與 Canvas | **ChatGPT Work**<br>12/14 併入主對話；串聯 1,400+ 插件與 Skydive 控桌 | **OpenAI Codex (App · CLI · Cloud)**<br>整合進 ChatGPT 桌面端、CLI、雲端沙盒與手機遠端 | **Codex IDE Extension**<br>嵌入 VS Code 與相容編輯器側邊欄（GPT-6.3 Astra） |
 | **SpaceXSI (原 xAI)** | **Grok · Grok in X** | **整合進 Grok Build · Grok Imagine**<br>Build 內建 Design Mode / 畫布與 Imagine 影音工坊 | **Grok Bot**<br>專屬雲端電腦、即時事件觸發、Saved Skills 與團隊代理 | **Grok Build (TUI / CLI)**<br>整合 Cursor Harness、多模型切換與 @Build 跨平台呼叫 | **Grok Build Desktop（原 Cursor）**<br>11/30 正式更名；重寫 Agents Window 並支援多模型 IDE |
 | **Microsoft** | **Copilot** | **Copilot Pages · Workspaces**<br>多人動態畫布、團隊記憶工作區（原 Notebooks）與 Office | **Copilot Cowork**<br>跨 M365 多步商務代理、事件觸發與 24/7 排程 | **GitHub Copilot CLI · Coding Agent**<br>雲端自動發 PR、終端與獨立 App（含 M365 Copilot Code） | **Copilot Agent Mode · Fusion**<br>VS Code / Visual Studio 2026 自主修復與多模型協作 |
 
@@ -68,10 +74,13 @@
 
 - `data/matrix.json`：單一資料來源（Single Source of Truth），包含所有廠商欄位、查核日期、更新紀錄與官方來源。
 - `scripts/build.mjs`：零相依 Node.js 建置腳本，負責驗證資料結構並自動同步產生 `index.html` 與 `README.md`。
+- `scripts/render_image.py`：以本機無頭 Chrome + Playwright 將 `index.html` 主畫布渲染為高解析 2x PNG 圖檔（`assets/ai-five-giants-matrix.png`）。
 - `index.html`：自給自足的簡報風格網頁（不需後端與外部建置工具），可直接透過 GitHub Pages 公開分享或嵌入網頁。
+- `assets/ai-five-giants-matrix.png`：每日更新同步產出的高解析靜態簡報圖檔，可直接下載分享或嵌入文章。
 
-重新產生圖表與文件：
+重新產生圖表、圖檔與文件：
 
 ```bash
 node scripts/build.mjs
+python3 scripts/render_image.py
 ```

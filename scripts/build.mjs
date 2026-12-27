@@ -191,7 +191,7 @@ ${links}
 
         body {
             background-color: var(--bg-page);
-            font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            font-family: 'Noto Sans TC', 'Noto Sans CJK TC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
             color: var(--text-main);
             margin: 0;
             padding: 0 0 3rem;
@@ -200,7 +200,7 @@ ${links}
         }
 
         .serif-title {
-            font-family: 'Noto Serif TC', Georgia, serif;
+            font-family: 'Noto Serif TC', 'Noto Serif CJK TC', Georgia, serif;
         }
 
         /* 頂部控制工具列 */
@@ -487,7 +487,7 @@ ${links}
 
         .matrix-table tbody tr td.vendor-cell {
             background-color: var(--vendor-bg);
-            font-family: 'Noto Serif TC', Georgia, serif;
+            font-family: 'Noto Serif TC', 'Noto Serif CJK TC', Georgia, serif;
             color: var(--accent-terra);
             font-weight: 700;
             font-size: 1.32rem;
@@ -505,7 +505,7 @@ ${links}
         }
 
         .cell-title-chat {
-            font-size: 19.5px;
+            font-size: 18px;
             margin-bottom: 0;
         }
 
@@ -633,7 +633,7 @@ ${links}
         }
 
         .details-heading {
-            font-family: 'Noto Serif TC', Georgia, serif;
+            font-family: 'Noto Serif TC', 'Noto Serif CJK TC', Georgia, serif;
             font-size: 1.15rem;
             font-weight: 700;
             color: var(--text-dark);
@@ -646,7 +646,7 @@ ${links}
         }
 
         .details-heading small {
-            font-family: 'Noto Sans TC', sans-serif;
+            font-family: 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif;
             font-size: 0.75rem;
             font-weight: 400;
             color: var(--text-muted);
@@ -1228,6 +1228,12 @@ function renderReadme(data) {
 >
 > 線上互動圖表（支援高解析 **PNG 匯出**、**PDF 列印**、**Markdown 複製**與**單檔 HTML 下載**）：開啟本專案根目錄的 [\`index.html\`](./index.html)（啟用 GitHub Pages 後可直接由 \`https://chuanhello.github.io/AIProductBig5Company/\` 公開檢視）。
 
+## 最新圖表預覽（每日自動產出）
+
+![${meta.pageTitle}（${lastVerified} 查核）](./assets/ai-five-giants-matrix.png)
+
+> 高解析圖檔路徑：[\`assets/ai-five-giants-matrix.png\`](./assets/ai-five-giants-matrix.png)（2x Retina PNG，依照 HUASHU 簡報主題配色與紅框配置自動渲染）。
+
 ---
 
 ## 產品對位總覽矩陣
@@ -1252,12 +1258,15 @@ ${sourcesMd}
 
 - \`data/matrix.json\`：單一資料來源（Single Source of Truth），包含所有廠商欄位、查核日期、更新紀錄與官方來源。
 - \`scripts/build.mjs\`：零相依 Node.js 建置腳本，負責驗證資料結構並自動同步產生 \`index.html\` 與 \`README.md\`。
+- \`scripts/render_image.py\`：以本機無頭 Chrome + Playwright 將 \`index.html\` 主畫布渲染為高解析 2x PNG 圖檔（\`assets/ai-five-giants-matrix.png\`）。
 - \`index.html\`：自給自足的簡報風格網頁（不需後端與外部建置工具），可直接透過 GitHub Pages 公開分享或嵌入網頁。
+- \`assets/ai-five-giants-matrix.png\`：每日更新同步產出的高解析靜態簡報圖檔，可直接下載分享或嵌入文章。
 
-重新產生圖表與文件：
+重新產生圖表、圖檔與文件：
 
 \`\`\`bash
 node scripts/build.mjs
+python3 scripts/render_image.py
 \`\`\`
 `;
 }

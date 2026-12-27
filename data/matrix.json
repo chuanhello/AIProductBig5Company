@@ -157,8 +157,8 @@
           "description": "專案記憶區、即時網站託管、共編簡報與 Canvas"
         },
         "general_agent": {
-          "title": "ChatGPT Work（整合進 Chat）",
-          "description": "12/14 併入主對話，串聯 1,400+ 插件與 Skydive 控桌"
+          "title": "ChatGPT Work",
+          "description": "12/14 併入主對話；串聯 1,400+ 插件與 Skydive 控桌"
         },
         "standalone_coding_agent": {
           "title": "OpenAI Codex (App · CLI · Cloud)",
