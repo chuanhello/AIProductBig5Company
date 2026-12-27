@@ -1,4 +1,4 @@
-# 2026 五大 AI 巨頭在五大產品類別對位總覽
+# 五大 AI 巨頭在五大產品類別對位總覽
 
 > **每日自動追蹤校準**｜最後查核日期：**`2026-12-27`**｜最後內容異動：**`2026-12-27`**
 >
@@ -6,7 +6,7 @@
 
 ## 最新圖表預覽（每日自動產出）
 
-![2026 五大 AI 巨頭在五大產品類別對位總覽（2026-12-27 查核）](./assets/ai-five-giants-matrix.png)
+![五大 AI 巨頭在五大產品類別對位總覽（2026-12-27 查核）](./assets/ai-five-giants-matrix.png)
 
 > 高解析圖檔路徑：[`assets/ai-five-giants-matrix.png`](./assets/ai-five-giants-matrix.png)（2x Retina PNG，依照 HUASHU 簡報主題配色與紅框配置自動渲染）。
 
