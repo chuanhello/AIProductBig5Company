@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 五大 AI 巨頭在五大產品類別對位總覽（2026.12.27 更新）</title>
+    <meta name="description" content="五大 AI 巨頭產品分類全景矩陣 (Google · Anthropic · OpenAI · SpaceXSI · Microsoft &amp; GitHub)｜每日自動追蹤更新，最後查核：2026-12-27">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23141413'/%3E%3Crect x='4' y='4' width='24' height='24' rx='3' fill='none' stroke='%23C84B28' stroke-width='2' stroke-dasharray='4 2'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='serif' font-weight='700' font-size='14' fill='%23F5F2EB'%3E5%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet" crossorigin="anonymous">
+    <script defer src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+    <style>
+        :root {
+            --bg-page: #E2DFD7;
+            --bg-cream: #F5F2EB;
+            --header-dark: #141413;
+            --accent-terra: #C84B28;
+            --accent-terra-hover: #B03E1F;
+            --accent-terra-soft: #E07A5F;
+            --row-odd: #EFECE6;
+            --row-even: #F8F6F2;
+            --vendor-bg: #EAE6DF;
+            --text-main: #1D1D1B;
+            --text-dark: #141413;
+            --text-desc: #57534E;
+            --text-sub: #6E6A63;
+            --text-muted: #7A756C;
+            --border-color: #DCD7CD;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-page);
+            font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            color: var(--text-main);
+            margin: 0;
+            padding: 0 0 3rem;
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .serif-title {
+            font-family: 'Noto Serif TC', Georgia, serif;
+        }
+
+        /* 頂部控制工具列 */
+        .toolbar {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background-color: #1C1917;
+            color: #F5F5F4;
+            padding: 0.7rem 1.5rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+            border-bottom: 1px solid #44403C;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem 1rem;
+        }
+
+        .toolbar-status {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.25rem 0.65rem;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.02em;
+        }
+
+        .badge-view {
+            background-color: rgba(20, 83, 45, 0.72);
+            color: #DCFCE7;
+            border: 1px solid rgba(74, 222, 128, 0.3);
+        }
+
+        .badge-edit {
+            background-color: rgba(180, 83, 9, 0.85);
+            color: #FEF3C7;
+            border: 1px solid rgba(251, 191, 36, 0.35);
+        }
+
+        .status-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 9999px;
+            background-color: #4ADE80;
+            display: inline-block;
+        }
+
+        .badge-edit .status-dot {
+            background-color: #FBBF24;
+        }
+
+        .toolbar-meta {
+            font-size: 0.8rem;
+            color: #D6D3D1;
+        }
+
+        .toolbar-meta strong {
+            color: #FFFFFF;
+            font-weight: 600;
+        }
+
+        .toolbar-actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn {
+            appearance: none;
+            border: 1px solid #57534E;
+            background-color: #292524;
+            color: #E7E5E4;
+            padding: 0.4rem 0.75rem;
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 0.75rem;
+            font-weight: 500;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.38rem;
+            transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background-color: #44403C;
+            color: #FFFFFF;
+        }
+
+        .btn:disabled {
+            opacity: 0.6;
+            cursor: wait;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-terra);
+            border-color: var(--accent-terra);
+            color: #FFFFFF;
+            font-weight: 600;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-terra-hover);
+            border-color: var(--accent-terra-hover);
+        }
+
+        .btn-danger:hover {
+            background-color: rgba(127, 29, 29, 0.75);
+            border-color: #B91C1C;
+        }
+
+        .btn-active {
+            border-color: #F97316;
+            background-color: rgba(200, 75, 40, 0.22);
+            color: #FFF7ED;
+        }
+
+        .indicator-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 9999px;
+            background-color: #F97316;
+            display: inline-block;
+        }
+
+        .indicator-dot.off {
+            background-color: #78716C;
+        }
+
+        .edit-only {
+            display: none !important;
+        }
+
+        body.edit-mode .edit-only {
+            display: inline-flex !important;
+        }
+
+        body.edit-mode button.row-action.edit-only {
+            display: inline-block !important;
+        }
+
+        /* 簡報畫布容器 */
+        .page-wrap {
+            max-width: 1392px;
+            margin: 1.5rem auto 0;
+            padding: 0 1rem;
+        }
+
+        .slide-container {
+            background-color: var(--bg-cream);
+            max-width: 1360px;
+            margin: 0 auto;
+            padding: 2.05rem 2.9rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+            border-radius: 4px;
+            position: relative;
+        }
+
+        /* 頂部眉標與標題 */
+        .meta-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            font-size: 11px;
+            letter-spacing: 0.2em;
+            color: var(--text-muted);
+            font-weight: 500;
+            margin-bottom: 1.05rem;
+            text-transform: uppercase;
+        }
+
+        .subtitle-row {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 0.35rem;
+        }
+
+        .subtitle-rule {
+            width: 1.75rem;
+            height: 1.5px;
+            background-color: var(--accent-terra);
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .subtitle-text {
+            font-size: 0.75rem;
+            letter-spacing: 0.18em;
+            color: var(--accent-terra);
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .main-title {
+            font-size: 2.2rem;
+            line-height: 1.25;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin: 0 0 1.2rem;
+            color: var(--text-dark);
+        }
+
+        .main-title .accent {
+            color: var(--accent-terra);
+        }
+
+        /* 表格響應式捲動層 */
+        .table-scroll {
+            width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        /* 矩陣表格與虛線框設計 */
+        .matrix-table {
+            width: 100%;
+            min-width: 1080px;
+            border-collapse: separate;
+            border-spacing: 0;
+            table-layout: fixed;
+        }
+
+        .matrix-table th,
+        .matrix-table td {
+            padding: 0.95rem 1.1rem;
+            vertical-align: middle;
+            border-bottom: 1px solid var(--border-color);
+            position: relative;
+            word-break: break-word;
+        }
+
+        .matrix-table thead th {
+            background-color: var(--header-dark);
+            color: #FFFFFF;
+            text-align: left;
+            font-weight: 700;
+            border-bottom: 2px solid var(--accent-terra);
+            padding-top: 1.05rem;
+            padding-bottom: 1.05rem;
+        }
+
+        .th-vendor {
+            font-size: 16.5px;
+            color: #E7E5E4;
+            font-weight: 600;
+        }
+
+        .th-title {
+            font-size: 15.75px;
+            font-weight: 700;
+            color: #FFFFFF;
+            margin-bottom: 0.18rem;
+            line-height: 1.3;
+        }
+
+        .th-sub {
+            font-size: 12.5px;
+            font-weight: 400;
+            color: var(--accent-terra-soft);
+            line-height: 1.35;
+        }
+
+        .matrix-table tbody tr:nth-child(odd) td {
+            background-color: var(--row-odd);
+        }
+
+        .matrix-table tbody tr:nth-child(even) td {
+            background-color: var(--row-even);
+        }
+
+        .matrix-table tbody tr td.vendor-cell {
+            background-color: var(--vendor-bg);
+            font-family: 'Noto Serif TC', Georgia, serif;
+            color: var(--accent-terra);
+            font-weight: 700;
+            font-size: 1.32rem;
+            line-height: 1.3;
+            letter-spacing: -0.01em;
+            width: 13%;
+        }
+
+        .cell-title {
+            font-weight: 700;
+            font-size: 17px;
+            color: var(--text-dark);
+            margin-bottom: 0.35rem;
+            line-height: 1.35;
+        }
+
+        .cell-title-chat {
+            font-size: 19.5px;
+            margin-bottom: 0;
+        }
+
+        .sub-desc {
+            font-size: 13.75px;
+            color: var(--text-desc);
+            line-height: 1.55;
+        }
+
+        .sub-desc-chat {
+            font-size: 13.5px;
+            color: var(--text-sub);
+            margin-top: 0.25rem;
+        }
+
+        .sub-desc:empty {
+            display: none;
+        }
+
+        /* 紅色虛線群組框 (1、2欄一組，4、5欄一組) */
+        .dashed-box-active .col-group-1-left,
+        .dashed-box-active .col-group-2-left {
+            border-left: 2.5px dashed var(--accent-terra) !important;
+        }
+
+        .dashed-box-active .col-group-1-right,
+        .dashed-box-active .col-group-2-right {
+            border-right: 2.5px dashed var(--accent-terra) !important;
+        }
+
+        .dashed-box-active thead th.col-group-1-left,
+        .dashed-box-active thead th.col-group-1-right,
+        .dashed-box-active thead th.col-group-2-left,
+        .dashed-box-active thead th.col-group-2-right {
+            border-top: 2.5px dashed var(--accent-terra) !important;
+        }
+
+        .dashed-box-active tbody tr:last-child td.col-group-1-left,
+        .dashed-box-active tbody tr:last-child td.col-group-1-right,
+        .dashed-box-active tbody tr:last-child td.col-group-2-left,
+        .dashed-box-active tbody tr:last-child td.col-group-2-right {
+            border-bottom: 2.5px dashed var(--accent-terra) !important;
+        }
+
+        /* 頁尾 */
+        .meta-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.5rem 1rem;
+            font-size: 12.5px;
+            color: var(--text-muted);
+            margin-top: 1.45rem;
+            padding-top: 0.45rem;
+        }
+
+        .meta-bottom-right {
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            font-size: 11.5px;
+            font-weight: 500;
+        }
+
+        /* 互動編輯模式樣式 */
+        [contenteditable="true"] {
+            outline: none;
+            transition: background-color 0.15s ease, box-shadow 0.15s ease;
+            border-radius: 3px;
+            cursor: text;
+        }
+
+        [contenteditable="true"]:hover {
+            background-color: rgba(200, 75, 40, 0.07);
+            box-shadow: 0 0 0 2px rgba(200, 75, 40, 0.16);
+        }
+
+        [contenteditable="true"]:focus {
+            background-color: rgba(255, 255, 255, 0.92);
+            color: #141413 !important;
+            box-shadow: 0 0 0 2px var(--accent-terra);
+        }
+
+        .row-action {
+            position: absolute;
+            top: 0.45rem;
+            left: 0.45rem;
+            background: none;
+            border: none;
+            color: #A8A29E;
+            font-size: 11px;
+            cursor: pointer;
+            opacity: 0;
+            transition: opacity 0.2s, color 0.15s;
+            padding: 2px 4px;
+        }
+
+        tr:hover .row-action {
+            opacity: 1;
+        }
+
+        .row-action:hover {
+            color: #DC2626;
+        }
+
+        /* 更新紀錄與來源查證區塊 (不列入列印與 PNG 匯出) */
+        .details-panel {
+            max-width: 1360px;
+            margin: 1.5rem auto 0;
+            background-color: #FAF8F4;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            padding: 1.75rem 2.25rem;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+        }
+
+        .details-panel.collapsed {
+            display: none;
+        }
+
+        .details-grid {
+            display: grid;
+            grid-template-columns: 1.25fr 1fr;
+            gap: 2rem;
+        }
+
+        .details-heading {
+            font-family: 'Noto Serif TC', Georgia, serif;
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin: 0 0 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--accent-terra);
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .details-heading small {
+            font-family: 'Noto Sans TC', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 400;
+            color: var(--text-muted);
+        }
+
+        .log-entry {
+            margin-bottom: 1.1rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .log-entry:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .log-entry-head {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.6rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .log-date {
+            font-size: 0.75rem;
+            font-weight: 700;
+            background-color: var(--header-dark);
+            color: #FFFFFF;
+            padding: 0.15rem 0.5rem;
+            border-radius: 3px;
+            letter-spacing: 0.04em;
+        }
+
+        .log-summary {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .log-list {
+            margin: 0;
+            padding-left: 1.2rem;
+            font-size: 0.84rem;
+            color: var(--text-desc);
+            line-height: 1.65;
+        }
+
+        .log-list li {
+            margin-bottom: 0.35rem;
+        }
+
+        .sources-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0.85rem;
+        }
+
+        .source-group h4 {
+            margin: 0 0 0.25rem;
+            font-size: 0.86rem;
+            font-weight: 700;
+            color: var(--accent-terra);
+        }
+
+        .source-group ul {
+            margin: 0;
+            padding-left: 1.1rem;
+            font-size: 0.8rem;
+            line-height: 1.6;
+        }
+
+        .source-group a {
+            color: #44403C;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        .source-group a:hover {
+            color: var(--accent-terra);
+        }
+
+        /* Toast 提示 */
+        .toast {
+            position: fixed;
+            bottom: 1.25rem;
+            right: 1.25rem;
+            background-color: #1C1917;
+            color: #FFFFFF;
+            padding: 0.65rem 1rem;
+            border-radius: 5px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.22);
+            font-size: 0.84rem;
+            z-index: 100;
+            opacity: 0;
+            transform: translateY(6px);
+            pointer-events: none;
+            transition: opacity 0.22s ease, transform 0.22s ease;
+        }
+
+        .toast.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (max-width: 960px) {
+            .slide-container {
+                padding: 1.5rem 1.25rem;
+            }
+            .main-title {
+                font-size: 1.65rem;
+            }
+            .details-grid {
+                grid-template-columns: 1fr;
+            }
+            .details-panel {
+                padding: 1.25rem;
+            }
+        }
+
+        @media print {
+            body {
+                background-color: var(--bg-cream);
+                padding: 0;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .page-wrap {
+                margin: 0;
+                padding: 0;
+                max-width: 100%;
+            }
+            .slide-container {
+                margin: 0;
+                padding: 1.2rem 1.5rem;
+                box-shadow: none;
+                max-width: 100%;
+                width: 100%;
+            }
+            .table-scroll {
+                overflow: visible;
+            }
+            .matrix-table {
+                min-width: 0;
+            }
+            @page {
+                size: landscape;
+                margin: 0.5cm;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 頂部工具列 -->
+    <header class="no-print toolbar">
+        <div class="toolbar-status">
+            <span id="mode-badge" class="badge badge-view">
+                <span class="status-dot"></span>
+                <span id="mode-badge-text">公開檢視模式</span>
+            </span>
+            <span class="toolbar-meta">
+                每日自動校準 · 最後查核 <strong>2026-12-27</strong> · 內容異動 <strong>2026-12-27</strong>
+            </span>
+        </div>
+
+        <div class="toolbar-actions">
+            <button type="button" onclick="toggleDetailsPanel()" id="btn-details" class="btn">
+                更新紀錄與來源
+            </button>
+            <button type="button" onclick="toggleEditMode()" id="btn-edit-mode" class="btn">
+                切換編輯模式
+            </button>
+            <button type="button" onclick="toggleDashedBorders()" id="btn-dashed" class="btn">
+                <span class="indicator-dot" id="dashed-indicator"></span>
+                切換紅框
+            </button>
+            <button type="button" onclick="addVendorRow()" class="btn edit-only">
+                + 新增廠商列
+            </button>
+            <button type="button" onclick="resetOfficial()" class="btn btn-danger edit-only">
+                還原官方最新資料
+            </button>
+            <button type="button" onclick="exportMarkdown()" class="btn">
+                複製 Markdown
+            </button>
+            <button type="button" onclick="downloadHtml()" class="btn">
+                下載 HTML
+            </button>
+            <button type="button" onclick="exportPng()" id="btn-png" class="btn btn-primary">
+                下載 PNG 圖檔
+            </button>
+            <button type="button" onclick="window.print()" class="btn">
+                列印 / PDF
+            </button>
+        </div>
+    </header>
+
+    <!-- 提示 Toast -->
+    <div id="toast" class="no-print toast" role="status" aria-live="polite"></div>
+
+    <main class="page-wrap">
+        <!-- 簡報主畫布 -->
+        <section class="slide-container" id="slide-canvas">
+
+            <!-- 頂部眉標 -->
+            <div class="meta-top">
+                <div class="editable" id="meta-top-left">HUASHU SLIDES · AI PRODUCT TAXONOMY</div>
+                <div class="editable" id="meta-top-right">2026 FIVE GIANTS PRODUCT MATRIX</div>
+            </div>
+
+            <!-- 副標題 -->
+            <div class="subtitle-row">
+                <span class="subtitle-rule"></span>
+                <span class="editable subtitle-text" id="meta-subtitle">FIVE GIANTS PRODUCT MATRIX</span>
+            </div>
+
+            <!-- 主標題 -->
+            <h1 class="editable serif-title main-title" id="main-title">
+                2026 五大 AI 巨頭在<span class="accent">五大產品類別</span>對位總覽
+            </h1>
+
+            <!-- 矩陣表格 -->
+            <div class="table-scroll">
+                <table class="matrix-table dashed-box-active" id="matrix-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 13%;">
+                                <div class="editable th-vendor">廠商 (Vendor)</div>
+                            </th>
+                    <th class="col-group-1-left" style="width: 15.5%;">
+                        <div class="editable th-title">1. 對話式助理 (Chat)</div>
+                        <div class="editable th-sub">純雲端一問一答</div>
+                    </th>
+                    <th class="col-group-1-right" style="width: 18%;">
+                        <div class="editable th-title">2. 協作畫布 / 工作台</div>
+                        <div class="editable th-sub">並排共編 / 原型 / 知識庫</div>
+                    </th>
+                    <th style="width: 17.5%;">
+                        <div class="editable th-title">3. 通用任務 Agent</div>
+                        <div class="editable th-sub">跨工具、長時間任務執行</div>
+                    </th>
+                    <th class="col-group-2-left" style="width: 18%;">
+                        <div class="editable th-title">4. 獨立工程 Agent</div>
+                        <div class="editable th-sub">原生 OS / CLI 多代理編排</div>
+                    </th>
+                    <th class="col-group-2-right" style="width: 18%;">
+                        <div class="editable th-title">5. 帶有 IDE 的 Agent</div>
+                        <div class="editable th-sub">綁定圖形化程式碼編輯器</div>
+                    </th>
+                        </tr>
+                    </thead>
+                    <tbody id="matrix-tbody">
+                <!-- Google -->
+                <tr data-vendor="google">
+                    <td class="vendor-cell">
+                        <div class="editable vendor-name">Google</div>
+                        <button type="button" onclick="deleteRow(this)" class="no-print edit-only row-action" title="刪除此列" aria-label="刪除 Google">✕</button>
+                    </td>
+                    <td class="col-group-1-left">
+                        <div class="editable cell-title cell-title-chat">Gemini</div>
+                        <div class="editable sub-desc sub-desc-chat"></div>
+                    </td>
+                    <td class="col-group-1-right">
+                        <div class="editable cell-title">Gemini Canvas · Gemini Notebook</div>
+                        <div class="editable sub-desc">並排共編、來源知識庫（原 NotebookLM）與 AI Studio</div>
+                    </td>
+                    <td>
+                        <div class="editable cell-title">Gemini Tasks · Gemini Agent</div>
+                        <div class="editable sub-desc">原 Spark；雲端 VM 排程、跨 Workspace 與主動任務</div>
+                    </td>
+                    <td class="col-group-2-left">
+                        <div class="editable cell-title">Antigravity App · CLI</div>
+                        <div class="editable sub-desc">多代理指揮、行動端與遠端代理（Jules 12/31 退場）</div>
+                    </td>
+                    <td class="col-group-2-right">
+                        <div class="editable cell-title">Antigravity IDE · Extensions</div>
+                        <div class="editable sub-desc">原生 Agent IDE 與擴充套件（Code Assist 僅留企業版）</div>
+                    </td>
+                </tr>
+                <!-- Anthropic -->
+                <tr data-vendor="anthropic">
+                    <td class="vendor-cell">
+                        <div class="editable vendor-name">Anthropic</div>
+                        <button type="button" onclick="deleteRow(this)" class="no-print edit-only row-action" title="刪除此列" aria-label="刪除 Anthropic">✕</button>
+                    </td>
+                    <td class="col-group-1-left">
+                        <div class="editable cell-title cell-title-chat">Claude</div>
+                        <div class="editable sub-desc sub-desc-chat"></div>
+                    </td>
+                    <td class="col-group-1-right">
+                        <div class="editable cell-title">Claude Artifacts · Design</div>
+                        <div class="editable sub-desc">內建於對話之即時元件、UI 原型與 3D Builds 工作台</div>
+                    </td>
+                    <td>
+                        <div class="editable cell-title">Claude Duet · Claude Cowork</div>
+                        <div class="editable sub-desc">主動型雲端工作代理（12/10 開放）與整合式 Cowork</div>
+                    </td>
+                    <td class="col-group-2-left">
+                        <div class="editable cell-title">Claude Code (CLI · Desktop)</div>
+                        <div class="editable sub-desc">終端與獨立桌面代理、Claude Ship 與 PR Steward</div>
+                    </td>
+                    <td class="col-group-2-right">
+                        <div class="editable cell-title">Claude Code IDE Extensions</div>
+                        <div class="editable sub-desc">VS Code 與 JetBrains 官方側邊欄與 Diff 整合</div>
+                    </td>
+                </tr>
+                <!-- OpenAI -->
+                <tr data-vendor="openai">
+                    <td class="vendor-cell">
+                        <div class="editable vendor-name">OpenAI</div>
+                        <button type="button" onclick="deleteRow(this)" class="no-print edit-only row-action" title="刪除此列" aria-label="刪除 OpenAI">✕</button>
+                    </td>
+                    <td class="col-group-1-left">
+                        <div class="editable cell-title cell-title-chat">ChatGPT</div>
+                        <div class="editable sub-desc sub-desc-chat"></div>
+                    </td>
+                    <td class="col-group-1-right">
+                        <div class="editable cell-title">ChatGPT Projects · Sites · Slides</div>
+                        <div class="editable sub-desc">專案記憶區、即時網站託管、共編簡報與 Canvas</div>
+                    </td>
+                    <td>
+                        <div class="editable cell-title">ChatGPT Work（整合進 Chat）</div>
+                        <div class="editable sub-desc">12/14 併入主對話，串聯 1,400+ 插件與 Skydive 控桌</div>
+                    </td>
+                    <td class="col-group-2-left">
+                        <div class="editable cell-title">OpenAI Codex (App · CLI · Cloud)</div>
+                        <div class="editable sub-desc">整合進 ChatGPT 桌面端、CLI、雲端沙盒與手機遠端</div>
+                    </td>
+                    <td class="col-group-2-right">
+                        <div class="editable cell-title">Codex IDE Extension</div>
+                        <div class="editable sub-desc">嵌入 VS Code 與相容編輯器側邊欄（GPT-6.3 Astra）</div>
+                    </td>
+                </tr>
+                <!-- SpaceXSI (原 xAI) -->
+                <tr data-vendor="spacexsi">
+                    <td class="vendor-cell">
+                        <div class="editable vendor-name">SpaceXSI (原 xAI)</div>
+                        <button type="button" onclick="deleteRow(this)" class="no-print edit-only row-action" title="刪除此列" aria-label="刪除 SpaceXSI (原 xAI)">✕</button>
+                    </td>
+                    <td class="col-group-1-left">
+                        <div class="editable cell-title cell-title-chat">Grok · Grok in X</div>
+                        <div class="editable sub-desc sub-desc-chat"></div>
+                    </td>
+                    <td class="col-group-1-right">
+                        <div class="editable cell-title">整合進 Grok Build · Grok Imagine</div>
+                        <div class="editable sub-desc">Build 內建 Design Mode / 畫布與 Imagine 影音工坊</div>
+                    </td>
+                    <td>
+                        <div class="editable cell-title">Grok Bot</div>
+                        <div class="editable sub-desc">專屬雲端電腦、即時事件觸發、Saved Skills 與團隊代理</div>
+                    </td>
+                    <td class="col-group-2-left">
+                        <div class="editable cell-title">Grok Build (TUI / CLI)</div>
+                        <div class="editable sub-desc">整合 Cursor Harness、多模型切換與 @Build 跨平台呼叫</div>
+                    </td>
+                    <td class="col-group-2-right">
+                        <div class="editable cell-title">Grok Build Desktop（原 Cursor）</div>
+                        <div class="editable sub-desc">11/30 正式更名；重寫 Agents Window 並支援多模型 IDE</div>
+                    </td>
+                </tr>
+                <!-- Microsoft -->
+                <tr data-vendor="microsoft">
+                    <td class="vendor-cell">
+                        <div class="editable vendor-name">Microsoft</div>
+                        <button type="button" onclick="deleteRow(this)" class="no-print edit-only row-action" title="刪除此列" aria-label="刪除 Microsoft">✕</button>
+                    </td>
+                    <td class="col-group-1-left">
+                        <div class="editable cell-title cell-title-chat">Copilot</div>
+                        <div class="editable sub-desc sub-desc-chat"></div>
+                    </td>
+                    <td class="col-group-1-right">
+                        <div class="editable cell-title">Copilot Pages · Workspaces</div>
+                        <div class="editable sub-desc">多人動態畫布、團隊記憶工作區（原 Notebooks）與 Office</div>
+                    </td>
+                    <td>
+                        <div class="editable cell-title">Copilot Cowork</div>
+                        <div class="editable sub-desc">跨 M365 多步商務代理、事件觸發與 24/7 排程</div>
+                    </td>
+                    <td class="col-group-2-left">
+                        <div class="editable cell-title">GitHub Copilot CLI · Coding Agent</div>
+                        <div class="editable sub-desc">雲端自動發 PR、終端與獨立 App（含 M365 Copilot Code）</div>
+                    </td>
+                    <td class="col-group-2-right">
+                        <div class="editable cell-title">Copilot Agent Mode · Fusion</div>
+                        <div class="editable sub-desc">VS Code / Visual Studio 2026 自主修復與多模型協作</div>
+                    </td>
+                </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 底部頁尾 -->
+            <div class="meta-bottom">
+                <div class="editable" id="meta-bottom-left">五大 AI 巨頭產品分類全景矩陣 (Google · Anthropic · OpenAI · SpaceXSI · Microsoft &amp; GitHub)</div>
+                <div class="editable meta-bottom-right" id="meta-bottom-right">HUASHU EDITORIAL STYLE · VERIFIED 2026.12.27</div>
+            </div>
+
+        </section>
+
+        <!-- 更新紀錄與官方來源查證區塊 -->
+        <section class="no-print details-panel collapsed" id="details-panel" aria-label="更新紀錄與資料來源">
+            <div class="details-grid">
+                <div>
+                    <h2 class="details-heading">
+                        <span>版本更新紀錄 (Changelog)</span>
+                        <small>最後查核：2026-12-27</small>
+                    </h2>
+                <article class="log-entry">
+                    <div class="log-entry-head">
+                        <span class="log-date">2026-12-27</span>
+                        <span class="log-summary">首次自 Google Sites 遷移至 Git 專案並完成全線 2026 年底產品校準</span>
+                    </div>
+                    <ul class="log-list">
+                        <li>Google：NotebookLM 更新為更名後的 Gemini Notebook；移除已於 2026/05 退場的 Project Mariner，更新 Gemini Spark 為 Gemini Tasks 並加入 12/14 發布的 Gemini Agent；Antigravity 補上 12/21 推出的行動端（Mobile）與遠端代理，標註 Jules 將於 12/31 退場及 Code Assist 個人版停用。</li>
+                        <li>Anthropic：補上 12/10 正式開放的主動型雲端代理 Claude Duet；反映 Claude Cowork 與 Claude Design 整合進統一 Claude 體驗及 12/21 的 3D Builds；Claude Code 補上獨立桌面端、Claude Ship 與 PR Steward。</li>
+                        <li>OpenAI：補上 ChatGPT Sites 與 Slides；反映 12/14 起 ChatGPT Work 逐步併入主對話與 Mac Skydive 控桌功能；反映 Codex App 併入 ChatGPT 桌面端與 GPT-6.3 Astra 支援。</li>
+                        <li>SpaceXSI (原 xAI)：廠商名稱更新為 SpaceXSI；反映 11/30 SpaceXSI 將收購後的 Cursor 桌面版正式更名為 Grok Build Desktop（重寫 Agents Window，12/7 起啟用 @Build），並同步 Grok Bot 12 月即時事件觸發與 Saved Skills 更新。</li>
+                        <li>Microsoft：反映 Copilot Notebooks 演進為 Copilot Workspaces（含團隊記憶）；Copilot Cowork 補上 12 月事件驅動任務；工程代理補上 GitHub Copilot App、CLI、Coding Agent、M365 Copilot Code 與 VS Code / Visual Studio 2026 之 Copilot Fusion。</li>
+                    </ul>
+                </article>
+                </div>
+                <div>
+                    <h2 class="details-heading">
+                        <span>官方查證來源 (Sources)</span>
+                        <small>點擊驗證最新公告</small>
+                    </h2>
+                    <div class="sources-grid">
+                    <div class="source-group">
+                        <h4>Google</h4>
+                        <ul>
+                            <li><a href="https://notebook.google/intl/zh-TW" target="_blank" rel="noopener noreferrer">Gemini Notebook (原 NotebookLM 更名公告)</a></li>
+                            <li><a href="https://support.google.com/gemini/answer/17094507" target="_blank" rel="noopener noreferrer">Gemini Apps Release Notes &amp; Tasks 說明</a></li>
+                            <li><a href="https://antigravity.google/blog/antigravity-mobile/" target="_blank" rel="noopener noreferrer">Google Antigravity 平台與 Mobile 發布</a></li>
+                            <li><a href="https://jules.google/docs/changelog/" target="_blank" rel="noopener noreferrer">Google Jules 退場公告 (2026/12/31)</a></li>
+                            <li><a href="https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals" target="_blank" rel="noopener noreferrer">Gemini Code Assist 個人版停用說明</a></li>
+                        </ul>
+                    </div>
+                    <div class="source-group">
+                        <h4>Anthropic</h4>
+                        <ul>
+                            <li><a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" target="_blank" rel="noopener noreferrer">Claude Duet 全面開放公告 (2026/12/10)</a></li>
+                            <li><a href="https://claude.com/resources/articles/cowork-is-now-claude" target="_blank" rel="noopener noreferrer">Claude Cowork 整合進統一 Claude 體驗</a></li>
+                            <li><a href="https://claude.com/changelog/claude-design-built-into-claude" target="_blank" rel="noopener noreferrer">Claude Design 內建化與 3D Builds</a></li>
+                            <li><a href="https://code.claude.com/docs/en/overview" target="_blank" rel="noopener noreferrer">Claude Code 官方文件與 Desktop/IDE 整合</a></li>
+                        </ul>
+                    </div>
+                    <div class="source-group">
+                        <h4>OpenAI</h4>
+                        <ul>
+                            <li><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" target="_blank" rel="noopener noreferrer">ChatGPT Release Notes (2026/12)</a></li>
+                            <li><a href="https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt" target="_blank" rel="noopener noreferrer">Agentic Tools in ChatGPT (Chat/Work 整合)</a></li>
+                            <li><a href="https://learn.chatgpt.com/docs/changelog" target="_blank" rel="noopener noreferrer">OpenAI Codex 官方頁面與 Changelog</a></li>
+                        </ul>
+                    </div>
+                    <div class="source-group">
+                        <h4>SpaceXSI (原 xAI)</h4>
+                        <ul>
+                            <li><a href="https://spacexsi.com/" target="_blank" rel="noopener noreferrer">SpaceX Super Intelligence (SpaceXSI) 官方網站</a></li>
+                            <li><a href="https://forum.cursor.com/t/cursor-is-now-grok-build/179623" target="_blank" rel="noopener noreferrer">Cursor 正式更名為 Grok Build 官方公告 (2026/11/30)</a></li>
+                            <li><a href="https://docs.grok.com/build" target="_blank" rel="noopener noreferrer">Grok Build Agents Window 與 CLI 文件</a></li>
+                            <li><a href="https://grok.com/product/bot/changelog" target="_blank" rel="noopener noreferrer">Grok Bot Changelog (2026/12)</a></li>
+                        </ul>
+                    </div>
+                    <div class="source-group">
+                        <h4>Microsoft</h4>
+                        <ul>
+                            <li><a href="https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-microsoft-365-copilot-notebooks" target="_blank" rel="noopener noreferrer">Copilot Notebooks 更名為 Copilot Workspaces</a></li>
+                            <li><a href="https://learn.microsoft.com/en-us/copilot/cowork/whats-new" target="_blank" rel="noopener noreferrer">What&#39;s new in Copilot Cowork (2026/12)</a></li>
+                            <li><a href="https://learn.microsoft.com/zh-tw/copilot/code/" target="_blank" rel="noopener noreferrer">Microsoft Copilot Code 官方文件</a></li>
+                            <li><a href="https://blog.github.com/changelog/" target="_blank" rel="noopener noreferrer">GitHub Copilot Changelog (App / CLI / VS Code)</a></li>
+                        </ul>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const DATA_VERSION = '2026-12-27';
+        const STORAGE_KEY = 'huashu_ai_matrix_draft_' + DATA_VERSION;
+        let officialHTML = '';
+        let isEditMode = false;
+        let toastTimer = null;
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const canvas = document.getElementById('slide-canvas');
+            officialHTML = canvas.innerHTML;
+
+            canvas.addEventListener('input', () => {
+                if (isEditMode) {
+                    localStorage.setItem(STORAGE_KEY, canvas.innerHTML);
+                }
+            });
+        });
+
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.remove('show');
+            }, 2600);
+        }
+
+        function setEditableState(enabled) {
+            document.querySelectorAll('#slide-canvas .editable').forEach((el) => {
+                if (enabled) {
+                    el.setAttribute('contenteditable', 'true');
+                } else {
+                    el.removeAttribute('contenteditable');
+                }
+            });
+        }
+
+        function toggleEditMode() {
+            const canvas = document.getElementById('slide-canvas');
+            const badge = document.getElementById('mode-badge');
+            const badgeText = document.getElementById('mode-badge-text');
+            const btn = document.getElementById('btn-edit-mode');
+
+            isEditMode = !isEditMode;
+            document.body.classList.toggle('edit-mode', isEditMode);
+
+            if (isEditMode) {
+                const draft = localStorage.getItem(STORAGE_KEY);
+                if (draft && draft !== canvas.innerHTML) {
+                    canvas.innerHTML = draft;
+                }
+                setEditableState(true);
+                badge.classList.remove('badge-view');
+                badge.classList.add('badge-edit');
+                badgeText.textContent = '互動編輯模式';
+                btn.classList.add('btn-active');
+                btn.textContent = '退出編輯模式';
+                showToast('已開啟編輯模式，點擊畫布文字即可暫時修改並匯出。');
+            } else {
+                setEditableState(false);
+                badge.classList.remove('badge-edit');
+                badge.classList.add('badge-view');
+                badgeText.textContent = '公開檢視模式';
+                btn.classList.remove('btn-active');
+                btn.textContent = '切換編輯模式';
+                showToast('已切換回公開檢視模式。');
+            }
+        }
+
+        function toggleDetailsPanel() {
+            const panel = document.getElementById('details-panel');
+            const btn = document.getElementById('btn-details');
+            const isHidden = panel.classList.toggle('collapsed');
+            btn.classList.toggle('btn-active', !isHidden);
+            if (!isHidden) {
+                panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        function toggleDashedBorders() {
+            const table = document.getElementById('matrix-table');
+            const indicator = document.getElementById('dashed-indicator');
+            table.classList.toggle('dashed-box-active');
+            indicator.classList.toggle('off', !table.classList.contains('dashed-box-active'));
+            if (isEditMode) {
+                localStorage.setItem(STORAGE_KEY, document.getElementById('slide-canvas').innerHTML);
+            }
+        }
+
+        function addVendorRow() {
+            const tbody = document.getElementById('matrix-tbody');
+            const tr = document.createElement('tr');
+            tr.innerHTML = `
+                <td class="vendor-cell">
+                    <div class="editable vendor-name" contenteditable="true">新廠商</div>
+                    <button type="button" onclick="deleteRow(this)" class="no-print edit-only row-action" title="刪除此列">✕</button>
+                </td>
+                <td class="col-group-1-left">
+                    <div class="editable cell-title cell-title-chat" contenteditable="true">產品名稱</div>
+                    <div class="editable sub-desc sub-desc-chat" contenteditable="true"></div>
+                </td>
+                <td class="col-group-1-right">
+                    <div class="editable cell-title" contenteditable="true">產品名稱</div>
+                    <div class="editable sub-desc" contenteditable="true">產品定位與功能描述</div>
+                </td>
+                <td>
+                    <div class="editable cell-title" contenteditable="true">產品名稱</div>
+                    <div class="editable sub-desc" contenteditable="true">產品定位與功能描述</div>
+                </td>
+                <td class="col-group-2-left">
+                    <div class="editable cell-title" contenteditable="true">產品名稱</div>
+                    <div class="editable sub-desc" contenteditable="true">產品定位與功能描述</div>
+                </td>
+                <td class="col-group-2-right">
+                    <div class="editable cell-title" contenteditable="true">產品名稱</div>
+                    <div class="editable sub-desc" contenteditable="true">產品定位與功能描述</div>
+                </td>
+            `;
+            tbody.appendChild(tr);
+            if (isEditMode) {
+                localStorage.setItem(STORAGE_KEY, document.getElementById('slide-canvas').innerHTML);
+            }
+        }
+
+        function deleteRow(btn) {
+            const tr = btn.closest('tr');
+            if (tr && document.querySelectorAll('#matrix-tbody tr').length > 1) {
+                tr.remove();
+                if (isEditMode) {
+                    localStorage.setItem(STORAGE_KEY, document.getElementById('slide-canvas').innerHTML);
+                }
+            }
+        }
+
+        function resetOfficial() {
+            if (confirm('確定要放棄本機修改，還原為官方最新查核版本（' + DATA_VERSION + '）嗎？')) {
+                const canvas = document.getElementById('slide-canvas');
+                canvas.innerHTML = officialHTML;
+                localStorage.removeItem(STORAGE_KEY);
+                setEditableState(isEditMode);
+                showToast('已還原至官方最新版本（' + DATA_VERSION + '）。');
+            }
+        }
+
+        function buildMarkdownTable() {
+            const table = document.getElementById('matrix-table');
+            const headers = Array.from(table.querySelectorAll('thead th')).map((th) => {
+                const divs = th.querySelectorAll('.editable');
+                if (divs.length >= 2) {
+                    return divs[0].innerText.trim() + ' (' + divs[1].innerText.trim() + ')';
+                }
+                return th.innerText.trim();
+            });
+
+            let md = '| ' + headers.join(' | ') + ' |\n';
+            md += '| ' + headers.map(() => '---').join(' | ') + ' |\n';
+
+            const rows = table.querySelectorAll('tbody tr');
+            rows.forEach((row) => {
+                const cells = Array.from(row.querySelectorAll('td')).map((td, idx) => {
+                    if (idx === 0) {
+                        const vendorEl = td.querySelector('.vendor-name');
+                        return '**' + (vendorEl ? vendorEl.innerText.trim() : td.innerText.trim()) + '**';
+                    }
+                    const titleEl = td.querySelector('.cell-title');
+                    const descEl = td.querySelector('.sub-desc');
+                    const t = titleEl ? titleEl.innerText.trim() : td.innerText.trim();
+                    const d = descEl ? descEl.innerText.trim() : '';
+                    return d ? '**' + t + '**<br>' + d : '**' + t + '**';
+                });
+                md += '| ' + cells.join(' | ') + ' |\n';
+            });
+            return md;
+        }
+
+        async function exportMarkdown() {
+            const md = buildMarkdownTable();
+            try {
+                await navigator.clipboard.writeText(md);
+                showToast('已複製最新 Markdown 表格至剪貼簿！');
+            } catch {
+                const ta = document.createElement('textarea');
+                ta.value = md;
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand('copy');
+                ta.remove();
+                showToast('已複製最新 Markdown 表格至剪貼簿！');
+            }
+        }
+
+        function downloadHtml() {
+            const wasEdit = isEditMode;
+            if (wasEdit) setEditableState(false);
+            const htmlDoc = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+            if (wasEdit) setEditableState(true);
+
+            const blob = new Blob([htmlDoc], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'ai-five-giants-matrix-' + DATA_VERSION + '.html';
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            URL.revokeObjectURL(url);
+            showToast('已下載獨立 HTML 檔案！');
+        }
+
+        async function exportPng() {
+            const btn = document.getElementById('btn-png');
+            const canvasEl = document.getElementById('slide-canvas');
+            if (!window.htmlToImage) {
+                showToast('PNG 匯出元件載入中或離線無法載入，請改用「列印 / PDF」。');
+                return;
+            }
+            const originalText = btn.textContent;
+            btn.disabled = true;
+            btn.textContent = '產生 PNG 中...';
+
+            const wasEdit = isEditMode;
+            if (wasEdit) setEditableState(false);
+
+            const options = {
+                pixelRatio: 2,
+                backgroundColor: '#F5F2EB',
+                cacheBust: true,
+                filter: (node) => !(node.classList && node.classList.contains('no-print')),
+            };
+
+            try {
+                let dataUrl;
+                try {
+                    dataUrl = await window.htmlToImage.toPng(canvasEl, options);
+                } catch {
+                    dataUrl = await window.htmlToImage.toPng(canvasEl, { ...options, skipFonts: true });
+                }
+                const a = document.createElement('a');
+                a.href = dataUrl;
+                a.download = 'ai-five-giants-matrix-' + DATA_VERSION + '.png';
+                document.body.appendChild(a);
+                a.click();
+                a.remove();
+                showToast('已匯出高解析 PNG 圖檔！');
+            } catch (err) {
+                console.error('PNG export failed:', err);
+                showToast('PNG 匯出失敗，請改用「列印 / PDF」。');
+            } finally {
+                if (wasEdit) setEditableState(true);
+                btn.disabled = false;
+                btn.textContent = originalText;
+            }
+        }
+    </script>
+</body>
+</html>
