@@ -245,8 +245,8 @@
           "description": "跨 M365 多步商務代理、事件觸發與 24/7 排程"
         },
         "standalone_coding_agent": {
-          "title": "GitHub Copilot CLI · Coding Agent",
-          "description": "雲端自動發 PR、終端與獨立 App（含 M365 Copilot Code）"
+          "title": "GitHub Coding Agent · M365 Copilot Code",
+          "description": "GitHub CLI / 雲端 PR 與 M365 免 IDE 雙棲建置代理"
         },
         "ide_agent": {
           "title": "Copilot Agent Mode · Fusion",
@@ -263,7 +263,7 @@
           "url": "https://learn.microsoft.com/en-us/copilot/cowork/whats-new"
         },
         {
-          "label": "Microsoft Copilot Code 官方文件",
+          "label": "Microsoft 365 Copilot Code 官方文件 (2026/12 GA)",
           "url": "https://learn.microsoft.com/zh-tw/copilot/code/"
         },
         {
@@ -282,7 +282,7 @@
         "Anthropic：補上 12/10 正式開放的主動型雲端代理 Claude Duet；反映 Claude Cowork 與 Claude Design 整合進統一 Claude 體驗及 12/21 的 3D Builds；Claude Code 補上獨立桌面端、Claude Ship 與 PR Steward。",
         "OpenAI：補上 ChatGPT Sites 與 Slides；反映 12/14 起 ChatGPT Work 逐步併入主對話與 Mac Skydive 控桌功能；反映 Codex App 併入 ChatGPT 桌面端與 GPT-6.3 Astra 支援。",
         "SpaceXSI (原 xAI)：廠商名稱更新為 SpaceXSI；反映 11/30 SpaceXSI 將收購後的 Cursor 桌面版正式更名為 Grok Build Desktop（重寫 Agents Window，12/7 起啟用 @Build），並同步 Grok Bot 12 月即時事件觸發與 Saved Skills 更新。",
-        "Microsoft：反映 Copilot Notebooks 演進為 Copilot Workspaces（含團隊記憶）；Copilot Cowork 補上 12 月事件驅動任務；工程代理補上 GitHub Copilot App、CLI、Coding Agent、M365 Copilot Code 與 VS Code / Visual Studio 2026 之 Copilot Fusion。"
+        "Microsoft：反映 Copilot Notebooks 演進為 Copilot Workspaces（含團隊記憶）；Copilot Cowork 補上 12 月事件驅動任務；獨立工程代理並列 GitHub Coding Agent / CLI 與 12 月中 GA 的 M365 Copilot Code，IDE 端補上 VS Code / Visual Studio 2026 之 Copilot Fusion。"
       ]
     }
   ]
