@@ -154,6 +154,10 @@ ${links}
     })
     .join('\n');
 
+  const creditHtml = meta.credit
+    ? `\n                    <span class="meta-credit-sep" aria-hidden="true">|</span>\n                    <div class="editable meta-credit" id="meta-credit">${escapeHtml(meta.credit)}</div>`
+    : '';
+
   return `<!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
@@ -563,11 +567,32 @@ ${links}
             padding-top: 0.45rem;
         }
 
+        .meta-bottom-right-group {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+        }
+
         .meta-bottom-right {
             letter-spacing: 0.14em;
             text-transform: uppercase;
             font-size: 11.5px;
             font-weight: 500;
+        }
+
+        .meta-credit-sep {
+            color: #C2BCB2;
+            font-size: 11.5px;
+            user-select: none;
+        }
+
+        .meta-credit {
+            font-size: 11.5px;
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            color: var(--text-sub);
+            text-transform: none;
         }
 
         /* 互動編輯模式樣式 */
@@ -891,7 +916,9 @@ ${tbodyRows}
             <!-- 底部頁尾 -->
             <div class="meta-bottom">
                 <div class="editable" id="meta-bottom-left">${escapeHtml(meta.bottomLeft)}</div>
-                <div class="editable meta-bottom-right" id="meta-bottom-right">${escapeHtml(meta.bottomRightPrefix)} ${escapeHtml(dotDate)}</div>
+                <div class="meta-bottom-right-group">
+                    <div class="editable meta-bottom-right" id="meta-bottom-right">${escapeHtml(meta.bottomRightPrefix)} ${escapeHtml(dotDate)}</div>${creditHtml}
+                </div>
             </div>
 
         </section>

@@ -407,11 +407,32 @@
             padding-top: 0.45rem;
         }
 
+        .meta-bottom-right-group {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+        }
+
         .meta-bottom-right {
             letter-spacing: 0.14em;
             text-transform: uppercase;
             font-size: 11.5px;
             font-weight: 500;
+        }
+
+        .meta-credit-sep {
+            color: #C2BCB2;
+            font-size: 11.5px;
+            user-select: none;
+        }
+
+        .meta-credit {
+            font-size: 11.5px;
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            color: var(--text-sub);
+            text-transform: none;
         }
 
         /* 互動編輯模式樣式 */
@@ -888,7 +909,11 @@
             <!-- 底部頁尾 -->
             <div class="meta-bottom">
                 <div class="editable" id="meta-bottom-left">五大 AI 巨頭產品分類全景矩陣 (Google · Anthropic · OpenAI · SpaceXSI · Microsoft &amp; GitHub)</div>
-                <div class="editable meta-bottom-right" id="meta-bottom-right">HUASHU EDITORIAL STYLE · VERIFIED 2026.12.28</div>
+                <div class="meta-bottom-right-group">
+                    <div class="editable meta-bottom-right" id="meta-bottom-right">HUASHU EDITORIAL STYLE · VERIFIED 2026.12.28</div>
+                    <span class="meta-credit-sep" aria-hidden="true">|</span>
+                    <div class="editable meta-credit" id="meta-credit">Made by Chuan</div>
+                </div>
             </div>
 
         </section>

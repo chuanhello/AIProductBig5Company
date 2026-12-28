@@ -2,6 +2,11 @@
   "schemaVersion": "1.0.0",
   "lastVerified": "2026-12-28",
   "lastContentChange": "2026-12-27",
+  "automationPolicy": {
+    "noChangePolicy": "若無明確的官方產品發表、變更或消息，則不需調整任何產品內容（維持 vendors、sources、lastContentChange 與 changelog 不變）。",
+    "inaccuracyPolicy": "若檢查到現有圖表內容有寫得不正確或與官方資訊不符之處（非新產品發表），請先向使用者反應並附上官方依據與建議文字，未獲使用者確認前不要更新圖表、GitHub 或 Google Drive。",
+    "preserveCredit": "圖表頁尾須保留小字註明 Made by Chuan，且主標題不加年份前綴。"
+  },
   "meta": {
     "pageTitle": "五大 AI 巨頭在五大產品類別對位總覽",
     "topLeft": "HUASHU SLIDES · AI PRODUCT TAXONOMY",
@@ -12,6 +17,7 @@
     "titleSuffix": "對位總覽",
     "bottomLeft": "五大 AI 巨頭產品分類全景矩陣 (Google · Anthropic · OpenAI · SpaceXSI · Microsoft & GitHub)",
     "bottomRightPrefix": "HUASHU EDITORIAL STYLE · VERIFIED",
+    "credit": "Made by Chuan",
     "vendorHeader": "廠商 (Vendor)"
   },
   "columns": [
