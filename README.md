@@ -1,12 +1,12 @@
 # 五大 AI 巨頭在五大產品類別對位總覽
 
-> **每日自動追蹤校準**｜最後查核日期：**`2026-12-28`**｜最後內容異動：**`2026-12-27`**
+> **每日自動追蹤校準**｜最後查核日期：**`2026-12-29`**｜最後內容異動：**`2026-12-27`**
 >
 > 線上互動圖表（支援高解析 **PNG 匯出**、**PDF 列印**、**Markdown 複製**與**單檔 HTML 下載**）：開啟本專案根目錄的 [`index.html`](./index.html)（啟用 GitHub Pages 後可直接由 `https://chuanhello.github.io/AIProductBig5Company/` 公開檢視）。
 
 ## 最新圖表預覽（每日自動產出）
 
-![五大 AI 巨頭在五大產品類別對位總覽（2026-12-28 查核）](./assets/ai-five-giants-matrix.png)
+![五大 AI 巨頭在五大產品類別對位總覽（2026-12-29 查核）](./assets/ai-five-giants-matrix.png)
 
 > 高解析圖檔路徑：[`assets/ai-five-giants-matrix.png`](./assets/ai-five-giants-matrix.png)（2x Retina PNG，依照 HUASHU 簡報主題配色與紅框配置自動渲染）。
 
