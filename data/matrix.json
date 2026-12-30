@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "lastVerified": "2026-12-29",
+  "lastVerified": "2026-12-30",
   "lastContentChange": "2026-12-27",
   "automationPolicy": {
     "noChangePolicy": "若無明確的官方產品發表、變更或消息，則不需調整任何產品內容（維持 vendors、sources、lastContentChange 與 changelog 不變）。",
