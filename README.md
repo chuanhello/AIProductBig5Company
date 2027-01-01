@@ -1,12 +1,12 @@
 # 五大 AI 巨頭在五大產品類別對位總覽
 
-> **每日自動追蹤校準**｜最後查核日期：**`2026-12-31`**｜最後內容異動：**`2026-12-27`**
+> **每日自動追蹤校準**｜最後查核日期：**`2027-01-01`**｜最後內容異動：**`2027-01-01`**
 >
 > 線上互動圖表（支援高解析 **PNG 匯出**、**PDF 列印**、**Markdown 複製**與**單檔 HTML 下載**）：開啟本專案根目錄的 [`index.html`](./index.html)（啟用 GitHub Pages 後可直接由 `https://chuanhello.github.io/AIProductBig5Company/` 公開檢視）。
 
 ## 最新圖表預覽（每日自動產出）
 
-![五大 AI 巨頭在五大產品類別對位總覽（2026-12-31 查核）](./assets/ai-five-giants-matrix.png)
+![五大 AI 巨頭在五大產品類別對位總覽（2027-01-01 查核）](./assets/ai-five-giants-matrix.png)
 
 > 高解析圖檔路徑：[`assets/ai-five-giants-matrix.png`](./assets/ai-five-giants-matrix.png)（2x Retina PNG，依照 HUASHU 簡報主題配色與紅框配置自動渲染）。
 
@@ -16,7 +16,7 @@
 
 | 廠商 (Vendor) | 1. 對話式助理 (Chat)<br><sub>純雲端一問一答</sub> | 2. 協作畫布 / 工作台<br><sub>並排共編 / 原型 / 知識庫</sub> | 3. 通用任務 Agent<br><sub>跨工具、長時間任務執行</sub> | 4. 獨立工程 Agent<br><sub>原生 OS / CLI 多代理編排</sub> | 5. 帶有 IDE 的 Agent<br><sub>綁定圖形化程式碼編輯器</sub> |
 | --- | --- | --- | --- | --- | --- |
-| **Google** | **Gemini** | **Gemini Canvas · Gemini Notebook**<br>並排共編、來源知識庫（原 NotebookLM）與 AI Studio | **Gemini Tasks · Gemini Agent**<br>原 Spark；雲端 VM 排程、跨 Workspace 與主動任務 | **Antigravity App · CLI**<br>多代理指揮、行動端與遠端代理（Jules 12/31 退場） | **Antigravity IDE · Extensions**<br>原生 Agent IDE 與擴充套件（Code Assist 僅留企業版） |
+| **Google** | **Gemini** | **Gemini Canvas · Gemini Notebook**<br>並排共編、來源知識庫（原 NotebookLM）與 AI Studio | **Gemini Tasks · Gemini Agent**<br>原 Spark；雲端 VM 排程、跨 Workspace 與主動任務 | **Antigravity App · CLI**<br>多代理指揮、行動端與非同步遠端代理 | **Antigravity IDE · Extensions**<br>原生 Agent IDE 與擴充套件（Code Assist 僅留企業版） |
 | **Anthropic** | **Claude** | **Claude Artifacts · Design**<br>內建於對話之即時元件、UI 原型與 3D Builds 工作台 | **Claude Duet · Claude Cowork**<br>主動型雲端工作代理（12/10 開放）與整合式 Cowork | **Claude Code (CLI · Desktop)**<br>終端與獨立桌面代理、Claude Ship 與 PR Steward | **Claude Code IDE Extensions**<br>VS Code 與 JetBrains 官方側邊欄與 Diff 整合 |
 | **OpenAI** | **ChatGPT** | **ChatGPT Projects · Sites · Slides**<br>專案記憶區、即時網站託管、共編簡報與 Canvas | **ChatGPT Work**<br>12/14 併入主對話；串聯 1,400+ 插件與 Skydive 控桌 | **OpenAI Codex (App · CLI · Cloud)**<br>整合進 ChatGPT 桌面端、CLI、雲端沙盒與手機遠端 | **Codex IDE Extension**<br>嵌入 VS Code 與相容編輯器側邊欄（GPT-6.3 Astra） |
 | **SpaceXSI (原 xAI)** | **Grok · Grok in X** | **整合進 Grok Build · Grok Imagine**<br>Build 內建 Design Mode / 畫布與 Imagine 影音工坊 | **Grok Bot**<br>專屬雲端電腦、即時事件觸發、Saved Skills 與團隊代理 | **Grok Build (TUI / CLI)**<br>整合 Cursor Harness、多模型切換與 @Build 跨平台呼叫 | **Grok Build Desktop（原 Cursor）**<br>11/30 正式更名；重寫 Agents Window 並支援多模型 IDE |
@@ -25,6 +25,10 @@
 ---
 
 ## 更新紀錄 (Changelog)
+
+### 2027-01-01 — 確認 Google Jules 於 2026/12/31 正式退場並完成矩陣內容更新
+
+- Google：確認非同步程式碼代理 Jules 於 2026/12/31 正式退場並整合入 Antigravity，移除退場過渡標註，更新獨立工程代理描述為「多代理指揮、行動端與非同步遠端代理」。
 
 ### 2026-12-27 — 首次自 Google Sites 遷移至 Git 專案並完成全線 2026 年底產品校準
 
