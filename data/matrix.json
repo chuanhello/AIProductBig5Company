@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "lastVerified": "2026-12-31",
-  "lastContentChange": "2026-12-27",
+  "lastVerified": "2027-01-02",
+  "lastContentChange": "2027-01-02",
   "automationPolicy": {
     "noChangePolicy": "若無明確的官方產品發表、變更或消息，則不需調整任何產品內容（維持 vendors、sources、lastContentChange 與 changelog 不變）。",
     "inaccuracyPolicy": "若檢查到現有圖表內容有寫得不正確或與官方資訊不符之處（非新產品發表），請先向使用者反應並附上官方依據與建議文字，未獲使用者確認前不要更新圖表、GitHub 或 Google Drive。",
@@ -76,7 +76,7 @@
         },
         "standalone_coding_agent": {
           "title": "Antigravity App · CLI",
-          "description": "多代理指揮、行動端與遠端代理（Jules 12/31 退場）"
+          "description": "多代理指揮、行動端與遠端代理編排"
         },
         "ide_agent": {
           "title": "Antigravity IDE · Extensions",
@@ -97,8 +97,8 @@
           "url": "https://antigravity.google/blog/antigravity-mobile/"
         },
         {
-          "label": "Google Jules 退場公告 (2026/12/31)",
-          "url": "https://jules.google/docs/changelog/"
+          "label": "Google Antigravity 官方文件與 Remote Agents",
+          "url": "https://antigravity.google/docs/"
         },
         {
           "label": "Gemini Code Assist 個人版停用說明",
@@ -280,6 +280,13 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2027-01-02",
+      "summary": "確認 Google Jules 於 2026/12/31 正式退場並更新產品對位描述",
+      "changes": [
+        "Google：確認非同步 Coding Agent「Jules」已於 2026/12/31 正式終止服務，於獨立工程 Agent 欄位移除退場註記，聚焦 Antigravity 多代理指揮、行動端與遠端代理編排。"
+      ]
+    },
     {
       "date": "2026-12-27",
       "summary": "首次自 Google Sites 遷移至 Git 專案並完成全線 2026 年底產品校準",
